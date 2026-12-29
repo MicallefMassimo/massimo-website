@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookies — Massimo Micallef</title>
+<meta name="description" content="What this website stores on your device.">
+<script>
+  /* apply the saved theme before the page paints */
+  try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Style/index.css">
+</head>
+<body>
+
+<header class="sidebar">
+  <a href="index.html#portraits" class="wordmark">Massimo Micallef</a>
+
+  <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+  <div class="menu" id="menu">
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#portraits">Portraits</a></li>
+        <li><a href="index.html#product">Product</a></li>
+        <li><a href="index.html#event">Event</a></li>
+        <li><a href="index.html#location">Location</a></li>
+        <li><a href="index.html#analog">Analog</a></li>
+      </ul>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="details">
+      <p>
+        Based in Malta<br>
+        Available for commissions<br>
+        <a href="mailto:mass02mic@gmail.com">mass02mic@gmail.com</a><br>
+        <span class="clock" id="clock"></span>
+      </p>
+
+      <div class="social">
+        <a href="https://www.instagram.com/massimphotography" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X</a>
+        <a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo</a>
+      </div>
+
+      <div class="theme" role="group" aria-label="Colour theme">
+        <button type="button" data-mode="light" aria-pressed="true">Light</button>
+        <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+      </div>
+
+      <div class="legal-nav">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="cookies.html" aria-current="page">Cookies</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="document">
+    <h1>Cookies</h1>
+    <p class="updated">Last updated 11 December 2026</p>
+
+    <p>This website does not set any cookies. It has no analytics, advertising or tracking.</p>
+
+    <h2>What is stored on your device</h2>
+    <p>If you choose Light or Dark, your browser remembers that choice in its local storage, under the name &ldquo;theme&rdquo;. It is stored only when you press one of those buttons, stays on your device and is never sent to this website's server.</p>
+    <p>It is there only to provide the setting you asked for, so you will not see a cookie banner here.</p>
+
+    <h2>How to remove it</h2>
+    <p>Clear the website data for this site in your browser's settings. The website will go back to its light theme.</p>
+
+    <h2>Other services</h2>
+    <p>The typeface is loaded from Google Fonts, as explained in the <a href="privacy.html">Privacy Policy</a>. If you follow a link to Instagram, X or Vimeo, that website may set its own cookies under its own policy.</p>
+
+    <h2>Changes and questions</h2>
+    <p>This page will be updated if the website starts using cookies, and you will be asked for consent first where it is needed. Questions are welcome at <a href="mailto:mass02mic@gmail.com">mass02mic@gmail.com</a>.</p>
+
+    <footer class="legal">
+      <span>© 2026 Massimo Micallef.</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="cookies.html">Cookies</a>
+    </footer>
+</main>
+
+<script src="Script/index.js"></script>
+</body>
+</html>

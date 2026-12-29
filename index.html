@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Massimo Micallef — Photographer</title>
+<meta name="description" content="Massimo Micallef, photographer based in Malta. Portraits, product, event, location and analog work.">
+<script>
+  /* apply the saved theme before the page paints */
+  try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Style/index.css">
+</head>
+<body>
+
+<header class="sidebar">
+  <a href="#portraits" class="wordmark">Massimo Micallef</a>
+
+  <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+  <div class="menu" id="menu">
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#portraits" aria-current="true">Portraits</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#event">Event</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#analog">Analog</a></li>
+      </ul>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="details">
+      <p>
+        Based in Malta<br>
+        Available for commissions<br>
+        <a href="mailto:mass02mic@gmail.com">mass02mic@gmail.com</a><br>
+        <span class="clock" id="clock"></span>
+      </p>
+
+      <div class="social">
+        <a href="https://www.instagram.com/massimphotography" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X</a>
+        <a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo</a>
+      </div>
+
+      <div class="theme" role="group" aria-label="Colour theme">
+        <button type="button" data-mode="light" aria-pressed="true">Light</button>
+        <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+      </div>
+
+      <div class="legal-nav">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="cookies.html">Cookies</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Photos: swap each src for your own image and set width/height to its real pixel size.
+     Use COLOUR files: the site shows them in black and white and reveals the colour on hover.
+     data-name is the title shown when the photo is opened full screen. -->
+<main class="strip" id="strip" tabindex="-1">
+
+  <section class="series" id="portraits" aria-label="Portraits">
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1027/1800/1200" width="1800" height="1200" alt="Close portrait of a woman looking past the camera" fetchpriority="high"></button>
+      <figcaption>Portraits 01</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/64/960/1200" width="960" height="1200" alt="Woman in sunglasses in a bright field"></button>
+      <figcaption>Portraits 02</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/823/960/1200" width="960" height="1200" alt="Photographer raising a camera to their eye"></button>
+      <figcaption>Portraits 03</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/832/1800/1200" width="1800" height="1200" alt="Woman reading by window light" loading="lazy"></button>
+      <figcaption>Portraits 04</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/804/960/1200" width="960" height="1200" alt="Person holding an open book" loading="lazy"></button>
+      <figcaption>Portraits 05</figcaption>
+    </figure>
+  </section>
+
+  <section class="series" id="product" aria-label="Product">
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/21/1800/1200" width="1800" height="1200" alt="Pair of white heeled shoes" loading="lazy"></button>
+      <figcaption>Product 01</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/312/960/1200" width="960" height="1200" alt="Honey dripping into a bowl" loading="lazy"></button>
+      <figcaption>Product 02</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/175/960/1200" width="960" height="1200" alt="Face of a vintage clock" loading="lazy"></button>
+      <figcaption>Product 03</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/431/1800/1200" width="1800" height="1200" alt="Cup of coffee on a dark table" loading="lazy"></button>
+      <figcaption>Product 04</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/225/960/1200" width="960" height="1200" alt="Glass teapot and cup" loading="lazy"></button>
+      <figcaption>Product 05</figcaption>
+    </figure>
+  </section>
+
+  <section class="series" id="event" aria-label="Event">
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/158/1800/1200" width="1800" height="1200" alt="Concert crowd under stage lights" loading="lazy"></button>
+      <figcaption>Event 01</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/453/960/1200" width="960" height="1200" alt="Musicians performing on stage" loading="lazy"></button>
+      <figcaption>Event 02</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/452/1800/1200" width="1800" height="1200" alt="Raised hands in a concert crowd" loading="lazy"></button>
+      <figcaption>Event 03</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1082/1800/1200" width="1800" height="1200" alt="Hands playing a piano" loading="lazy"></button>
+      <figcaption>Event 04</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/117/960/1200" width="960" height="1200" alt="Silhouettes in front of a lit stage" loading="lazy"></button>
+      <figcaption>Event 05</figcaption>
+    </figure>
+  </section>
+
+  <section class="series" id="location" aria-label="Location">
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1047/960/1200" width="960" height="1200" alt="Narrow street between tall buildings" loading="lazy"></button>
+      <figcaption>Location 01</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1015/1800/1200" width="1800" height="1200" alt="River winding through a valley" loading="lazy"></button>
+      <figcaption>Location 02</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1040/960/1200" width="960" height="1200" alt="Castle on a wooded hillside" loading="lazy"></button>
+      <figcaption>Location 03</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1050/1800/1200" width="1800" height="1200" alt="Rocky coastline" loading="lazy"></button>
+      <figcaption>Location 04</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1055/1800/1200" width="1800" height="1200" alt="Still water at dusk" loading="lazy"></button>
+      <figcaption>Location 05</figcaption>
+    </figure>
+  </section>
+
+  <section class="series" id="analog" aria-label="Analog">
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/250/1800/1200" width="1800" height="1200" alt="Vintage film camera" loading="lazy"></button>
+      <figcaption>Analog 01</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/91/960/1200" width="960" height="1200" alt="Person holding a camera at waist height" loading="lazy"></button>
+      <figcaption>Analog 02</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/403/1800/1200" width="1800" height="1200" alt="Keys of an old typewriter" loading="lazy"></button>
+      <figcaption>Analog 03</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/96/1800/1200" width="1800" height="1200" alt="Film camera on a table" loading="lazy"></button>
+      <figcaption>Analog 04</figcaption>
+    </figure>
+    <figure class="photo" data-name="Image name">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/357/960/1200" width="960" height="1200" alt="Detail of a clock face" loading="lazy"></button>
+      <figcaption>Analog 05</figcaption>
+    </figure>
+  </section>
+
+  <section class="panel about" id="about">
+    <div class="about-intro">
+      <h2>Malta-based,<br><em>Mediterranean-minded.</em></h2>
+      <p>Massimo photographs people and place with a restrained, documentary eye,
+        mostly in monochrome and always in available light. Recent work moves between portraiture,
+        still life and quiet coastal document across Malta, Gozo and Sicily.</p>
+    </div>
+
+    <dl class="services">
+      <div>
+        <dt>Portrait Sessions</dt>
+        <dd>Individuals, couples, families — studio or on location.</dd>
+      </div>
+      <div>
+        <dt>Editorial &amp; Campaign</dt>
+        <dd>Fashion, brand and lifestyle work for print and digital.</dd>
+      </div>
+      <div>
+        <dt>Documentary Commissions</dt>
+        <dd>Long-form, on-location coverage of people and place.</dd>
+      </div>
+      <div>
+        <dt>Print Sales</dt>
+        <dd>Limited-run archival prints from published series.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="panel contact" id="contact">
+    <h2>Let's make something<br><em>quiet and lasting.</em></h2>
+    <p class="contact-links">
+      <button type="button" id="enquiryOpen" aria-haspopup="dialog">Start a project</button>
+      <a href="https://wa.me/35679861270" target="_blank" rel="noopener">Contact me on WhatsApp</a>
+      <a href="https://www.instagram.com/massimphotography" target="_blank" rel="noopener">See my Instagram</a>
+    </p>
+    <footer class="legal">
+      <span>© 2026 Massimo Micallef.</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="cookies.html">Cookies</a>
+    </footer>
+  </section>
+
+</main>
+
+<!-- contact form: Web3Forms (web3forms.com) emails each message to the address the access key was
+     created with. To change the address, create a new key and replace the access_key value. -->
+<dialog class="enquiry" id="enquiry" aria-labelledby="enquiryTitle">
+  <button class="enquiry-close" id="enquiryClose" type="button" aria-label="Close form">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+  </button>
+  <h2 id="enquiryTitle" tabindex="-1">Start a project</h2>
+
+  <form id="enquiryForm" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="5489ef56-a56e-4bc3-a9ae-96b687299c07">
+
+    <label for="enquiryName">Name</label>
+    <input id="enquiryName" name="name" type="text" autocomplete="name" maxlength="100" required>
+
+    <label for="enquiryEmail">Email</label>
+    <input id="enquiryEmail" name="email" type="email" autocomplete="email" maxlength="200" required>
+
+    <label for="enquiryMessage">Tell me about your project</label>
+    <textarea id="enquiryMessage" name="message" rows="5" maxlength="5000" required></textarea>
+
+    <input type="hidden" name="subject" value="New project enquiry from your website">
+    <input type="hidden" name="from_name" value="Massimo Micallef website">
+    <input class="enquiry-trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <p class="enquiry-note">Your message is sent through Web3Forms. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    <button class="enquiry-send" id="enquirySend" type="submit">Send message</button>
+  </form>
+  <p class="enquiry-status" id="enquiryStatus" role="status"></p>
+</dialog>
+
+<!-- full-screen photo viewer -->
+<dialog class="viewer" id="viewer" aria-label="Full-screen photo">
+  <img class="viewer-img" id="viewerImg" alt="">
+  <div class="viewer-caption" aria-live="polite">
+    <span class="viewer-name" id="viewerName"></span>
+    <span class="viewer-series" id="viewerSeries"></span>
+  </div>
+  <button class="viewer-btn viewer-prev" id="viewerPrev" type="button" aria-label="Previous photo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg>
+  </button>
+  <button class="viewer-btn viewer-next" id="viewerNext" type="button" aria-label="Next photo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>
+  </button>
+  <button class="viewer-btn viewer-close" id="viewerClose" type="button" aria-label="Close full screen">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+  </button>
+</dialog>
+
+<script src="Script/index.js"></script>
+</body>
+</html>
