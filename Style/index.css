@@ -216,10 +216,11 @@ button{
   display: grid;
   grid-template-columns: 400px 400px;
   gap: clamp(40px, 6vw, 90px);
-  align-content: center;
+  align-content: safe center;   /* long text on short screens stays scrollable from the top */
 }
 .about h2{ font-size: 34px; }
 .about-intro p{ margin-top: 24px; }
+.about-intro p + p{ margin-top: 16px; }
 .services > div{ padding: 16px 0; border-top: 1px solid var(--line); }
 .services > div:last-child{ border-bottom: 1px solid var(--line); }
 .services dt{ font-size: 18px; font-weight: 600; }
