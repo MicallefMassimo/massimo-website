@@ -179,7 +179,7 @@ button{
   width: calc(100% - 176px);
   height: calc(100% - 96px);
   object-fit: contain;
-  touch-action: manipulation;   /* a double tap closes the photo instead of zooming */
+  cursor: zoom-out;
 }
 .viewer-btn{
   position: absolute;

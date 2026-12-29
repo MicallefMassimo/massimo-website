@@ -244,12 +244,11 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('viewerNext').addEventListener('click', () => show(shown + 1));
   document.getElementById('viewerClose').addEventListener('click', () => viewer.close());
 
-  /* double click (or double tap) on the photo closes it. The short wait stops a double click
+  /* one click (or tap) on the photo closes it. The short wait stops a double click
      on the page from opening a photo and closing it again straight away. */
-  function closeOnDouble(){
-    if (viewer.open && Date.now() - openedAt > 600) viewer.close();
-  }
-  viewerImg.addEventListener('dblclick', closeOnDouble);
+  viewerImg.addEventListener('click', () => {
+    if (Date.now() - openedAt > 500) viewer.close();
+  });
 
   viewer.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') show(shown - 1);
@@ -257,7 +256,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* swipe left / right on touch screens */
-  let touchX = null, lastTap = 0;
+  let touchX = null;
   viewer.addEventListener('touchstart', (e) => {
     touchX = e.touches.length === 1 ? e.touches[0].clientX : null;
   }, { passive: true });
@@ -265,16 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (touchX === null) return;
     const moved = e.changedTouches[0].clientX - touchX;
     touchX = null;
-    if (Math.abs(moved) > 50) {
-      show(shown + (moved < 0 ? 1 : -1));
-    } else if (e.target === viewerImg && Math.abs(moved) < 15) {
-      const now = Date.now();
-      if (now - lastTap < 350) {
-        e.preventDefault();   // stops the second tap reaching the page underneath
-        closeOnDouble();
-        lastTap = 0;
-      } else lastTap = now;
-    }
+    if (Math.abs(moved) > 50) show(shown + (moved < 0 ? 1 : -1));
   });
 
   /* on closing, return to the last photo viewed */
