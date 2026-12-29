@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Massimo Micallef — Photographer</title>
-<meta name="description" content="Massimo Micallef, photographer based in Malta. Portraits, product, event, location and analog work.">
+<meta name="description" content="Massimo Micallef, photographer based in Malta. Portrait and product photography.">
 <script>
   /* apply the saved theme before the page paints */
   try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://ik.imagekit.io">
 <link rel="stylesheet" href="Style/index.css">
 </head>
 <body>
@@ -26,9 +27,6 @@
       <ul>
         <li><a href="#portraits" aria-current="true">Portraits</a></li>
         <li><a href="#product">Product</a></li>
-        <li><a href="#event">Event</a></li>
-        <li><a href="#location">Location</a></li>
-        <li><a href="#analog">Analog</a></li>
       </ul>
       <ul>
         <li><a href="#about">About</a></li>
@@ -65,122 +63,58 @@
 </header>
 
 <!-- Photos: swap each src for your own image and set width/height to its real pixel size.
+     The ImageKit links end in tr=h-1600,... which asks ImageKit for a web-sized copy.
      Use COLOUR files: the site shows them in black and white and reveals the colour on hover.
      data-name is the title shown when the photo is opened full screen. -->
 <main class="strip" id="strip" tabindex="-1">
 
   <section class="series" id="portraits" aria-label="Portraits">
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1027/1800/1200" width="1800" height="1200" alt="Close portrait of a woman looking past the camera" fetchpriority="high"></button>
+    <figure class="photo" data-name="In the Studio">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Amelie%20Cards%20&amp;%20Portraits0156-2.jpg?updatedAt=1796930102117&amp;tr=h-1600,c-at_max,q-80" width="1279" height="1600" alt="Smiling woman in jeans sitting on the floor and holding a tablet" fetchpriority="high"></button>
       <figcaption>Portraits 01</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/64/960/1200" width="960" height="1200" alt="Woman in sunglasses in a bright field"></button>
+    <figure class="photo" data-name="Low Light">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/_DSC5003edit.jpg?updatedAt=1796929877137&amp;tr=h-1600,c-at_max,q-80" width="1143" height="1600" alt="Low-key portrait of a woman in a black halter top against a dark background"></button>
       <figcaption>Portraits 02</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/823/960/1200" width="960" height="1200" alt="Photographer raising a camera to their eye"></button>
+    <figure class="photo" data-name="From Above">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Scarlet%20Photoshoot0318.jpg?updatedAt=1796929065353&amp;tr=h-1600,c-at_max,q-80" width="1200" height="1600" alt="Woman in tinted sunglasses and a grey gilet, photographed from above"></button>
       <figcaption>Portraits 03</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/832/1800/1200" width="1800" height="1200" alt="Woman reading by window light" loading="lazy"></button>
+    <figure class="photo" data-name="The Wooden Chair">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Scarlet%20Photoshoot0399.2.jpg?updatedAt=1796929001779&amp;tr=h-1600,c-at_max,q-80" width="1143" height="1600" alt="Woman in a red jumper sitting backwards on a wooden chair" loading="lazy"></button>
       <figcaption>Portraits 04</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/804/960/1200" width="960" height="1200" alt="Person holding an open book" loading="lazy"></button>
+    <figure class="photo" data-name="Instant Camera">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Scarlet%20Photoshoot0344.jpg?updatedAt=1796929065125&amp;tr=h-1600,c-at_max,q-80" width="1200" height="1600" alt="Woman in tinted sunglasses holding an instant camera under her chin" loading="lazy"></button>
       <figcaption>Portraits 05</figcaption>
+    </figure>
+    <figure class="photo" data-name="Red Jumper">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Scarlet%20Photoshoot0437.jpg?updatedAt=1796929002283&amp;tr=h-1600,c-at_max,q-80" width="2240" height="1600" alt="Woman in a red jumper and tinted sunglasses resting her face in her hands" loading="lazy"></button>
+      <figcaption>Portraits 06</figcaption>
     </figure>
   </section>
 
   <section class="series" id="product" aria-label="Product">
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/21/1800/1200" width="1800" height="1200" alt="Pair of white heeled shoes" loading="lazy"></button>
+    <figure class="photo" data-name="Vico Deodorant">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/vico1.jpg?updatedAt=1798543264545&amp;tr=h-1600,c-at_max,q-80" width="1600" height="1600" alt="Three tubes of Vico natural deodorant on a red and pink stand" loading="lazy"></button>
       <figcaption>Product 01</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/312/960/1200" width="960" height="1200" alt="Honey dripping into a bowl" loading="lazy"></button>
+    <figure class="photo" data-name="Omega Watch">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/_DSC6700.jpg?updatedAt=1796929425033&amp;tr=h-1600,c-at_max,q-80" width="1143" height="1600" alt="Silver Omega watch displayed in its open presentation box with red ribbon" loading="lazy"></button>
       <figcaption>Product 02</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/175/960/1200" width="960" height="1200" alt="Face of a vintage clock" loading="lazy"></button>
+    <figure class="photo" data-name="Triangle Watch">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/watches0332.jpg?updatedAt=1796929320748&amp;tr=h-1600,c-at_max,q-80" width="1143" height="1600" alt="Gold triangular watch with a black leather strap on a dark red background" loading="lazy"></button>
       <figcaption>Product 03</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/431/1800/1200" width="1800" height="1200" alt="Cup of coffee on a dark table" loading="lazy"></button>
+    <figure class="photo" data-name="Digital Gold">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/watches0469.2.jpg?updatedAt=1796929284267&amp;tr=h-1600,c-at_max,q-80" width="1143" height="1600" alt="Pattern of gold digital watches on a dark green background" loading="lazy"></button>
       <figcaption>Product 04</figcaption>
     </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/225/960/1200" width="960" height="1200" alt="Glass teapot and cup" loading="lazy"></button>
+    <figure class="photo" data-name="Yeni Raki">
+      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://ik.imagekit.io/utfz6hthf/Yeni%20Raki%20Vodka0282.jpg?updatedAt=1796929190623&amp;tr=h-1600,c-at_max,q-80" width="900" height="1600" alt="Bottle of Yeni Raki against a pale blue background" loading="lazy"></button>
       <figcaption>Product 05</figcaption>
-    </figure>
-  </section>
-
-  <section class="series" id="event" aria-label="Event">
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/158/1800/1200" width="1800" height="1200" alt="Concert crowd under stage lights" loading="lazy"></button>
-      <figcaption>Event 01</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/453/960/1200" width="960" height="1200" alt="Musicians performing on stage" loading="lazy"></button>
-      <figcaption>Event 02</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/452/1800/1200" width="1800" height="1200" alt="Raised hands in a concert crowd" loading="lazy"></button>
-      <figcaption>Event 03</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1082/1800/1200" width="1800" height="1200" alt="Hands playing a piano" loading="lazy"></button>
-      <figcaption>Event 04</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/117/960/1200" width="960" height="1200" alt="Silhouettes in front of a lit stage" loading="lazy"></button>
-      <figcaption>Event 05</figcaption>
-    </figure>
-  </section>
-
-  <section class="series" id="location" aria-label="Location">
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1047/960/1200" width="960" height="1200" alt="Narrow street between tall buildings" loading="lazy"></button>
-      <figcaption>Location 01</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1015/1800/1200" width="1800" height="1200" alt="River winding through a valley" loading="lazy"></button>
-      <figcaption>Location 02</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1040/960/1200" width="960" height="1200" alt="Castle on a wooded hillside" loading="lazy"></button>
-      <figcaption>Location 03</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1050/1800/1200" width="1800" height="1200" alt="Rocky coastline" loading="lazy"></button>
-      <figcaption>Location 04</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/1055/1800/1200" width="1800" height="1200" alt="Still water at dusk" loading="lazy"></button>
-      <figcaption>Location 05</figcaption>
-    </figure>
-  </section>
-
-  <section class="series" id="analog" aria-label="Analog">
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/250/1800/1200" width="1800" height="1200" alt="Vintage film camera" loading="lazy"></button>
-      <figcaption>Analog 01</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/91/960/1200" width="960" height="1200" alt="Person holding a camera at waist height" loading="lazy"></button>
-      <figcaption>Analog 02</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/403/1800/1200" width="1800" height="1200" alt="Keys of an old typewriter" loading="lazy"></button>
-      <figcaption>Analog 03</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/96/1800/1200" width="1800" height="1200" alt="Film camera on a table" loading="lazy"></button>
-      <figcaption>Analog 04</figcaption>
-    </figure>
-    <figure class="photo" data-name="Image name">
-      <button class="photo-open" type="button" aria-haspopup="dialog"><img src="https://picsum.photos/id/357/960/1200" width="960" height="1200" alt="Detail of a clock face" loading="lazy"></button>
-      <figcaption>Analog 05</figcaption>
     </figure>
   </section>
 
