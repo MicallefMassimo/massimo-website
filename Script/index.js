@@ -216,17 +216,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* full-screen photo viewer ------------------------------------------------------------ */
   const viewerImg = document.getElementById('viewerImg');
-  const viewerName = document.getElementById('viewerName');
-  const viewerSeries = document.getElementById('viewerSeries');
-  let shown = 0, opened = 0;
+  let shown = 0, opened = 0, openedAt = 0;
 
   function show(index){
     shown = (index + photos.length) % photos.length;
     const img = photos[shown].querySelector('img');
     viewerImg.src = img.src;
     viewerImg.alt = img.alt;
-    viewerName.textContent = photos[shown].dataset.name;
-    viewerSeries.textContent = photos[shown].querySelector('figcaption').textContent;
     // fetch the photos on either side so the arrows feel instant
     [shown + 1, shown - 1].forEach(i => {
       new Image().src = photos[(i + photos.length) % photos.length].querySelector('img').src;
@@ -241,11 +237,19 @@ document.addEventListener('DOMContentLoaded', () => {
     opened = loop.contains(photo) ? copies.indexOf(photo) : photos.indexOf(photo);
     show(opened);
     viewer.showModal();
+    openedAt = Date.now();
   });
 
   document.getElementById('viewerPrev').addEventListener('click', () => show(shown - 1));
   document.getElementById('viewerNext').addEventListener('click', () => show(shown + 1));
   document.getElementById('viewerClose').addEventListener('click', () => viewer.close());
+
+  /* double click (or double tap) on the photo closes it. The short wait stops a double click
+     on the page from opening a photo and closing it again straight away. */
+  function closeOnDouble(){
+    if (viewer.open && Date.now() - openedAt > 600) viewer.close();
+  }
+  viewerImg.addEventListener('dblclick', closeOnDouble);
 
   viewer.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') show(shown - 1);
@@ -253,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* swipe left / right on touch screens */
-  let touchX = null;
+  let touchX = null, lastTap = 0;
   viewer.addEventListener('touchstart', (e) => {
     touchX = e.touches.length === 1 ? e.touches[0].clientX : null;
   }, { passive: true });
@@ -261,7 +265,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (touchX === null) return;
     const moved = e.changedTouches[0].clientX - touchX;
     touchX = null;
-    if (Math.abs(moved) > 50) show(shown + (moved < 0 ? 1 : -1));
+    if (Math.abs(moved) > 50) {
+      show(shown + (moved < 0 ? 1 : -1));
+    } else if (e.target === viewerImg && Math.abs(moved) < 15) {
+      const now = Date.now();
+      if (now - lastTap < 350) {
+        e.preventDefault();   // stops the second tap reaching the page underneath
+        closeOnDouble();
+        lastTap = 0;
+      } else lastTap = now;
+    }
   });
 
   /* on closing, return to the last photo viewed */
